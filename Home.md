@@ -4,7 +4,7 @@
 
 This is a public place to post links, resources, tutorials, open-source Blitz apps, apps made with Blitz, etc. Please add whatever you want that's related to Blitz! You can create new categories if needed.
 
-### 👩‍🏫 Tutorials
+### 👩‍🏫 Tutorials/Courses
 
 -
 
@@ -15,6 +15,14 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 ### 📦 Packages/Libraries
 
 -
+
+### 🏛 Architectural Patterns (feel free to add new wiki pages for specific patterns/examples)
+
+-
+
+### 🏗 Made With Blitz (include link to repo if open-source)
+
+- [Combox](https://combox.app)
 
 ### 📹 Meetup Talks
 
@@ -27,7 +35,3 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 ### 🎤 Podcasts
 
 - 
-
-### 🏗 Made With Blitz (include link to repo if open-source)
-
-- [Combox](https://combox.app)
