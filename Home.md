@@ -38,6 +38,10 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - 2020/9/17 - [nor(DEV):Live](https://www.youtube.com/watch?v=UsJl7Mn5Y0E) (Brandon Bayer)
 - 2020/9/10 - [Mintbean Masterclass on Blitz.js](https://www.youtube.com/watch?v=3pnJx8GrJ2U) (Brandon Bayer)
 
+### 🕹 Livestreams
+
+- [Kitze talks to Brandon from Blitz: New features in Blitz.js, Authentication, Recipes, etc.](https://youtu.be/-M3qTFk4RPo)
+- [Kitze talks to Brandon from Blitz: Learning Blitz.js ](https://youtu.be/VabqJgrJglM)
 
 ### 👩‍🏫 Tutorials/Courses
 
