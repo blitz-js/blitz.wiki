@@ -4,13 +4,6 @@
 
 This is a public place to post links, resources, tutorials, open-source Blitz apps, apps made with Blitz, etc. Please add whatever you want that's related to Blitz! You can create new categories if needed.
 
-### 👩‍🏫 Tutorials/Courses
-
--
-
-### ✏️ Blog Posts
-
--
 
 ### 📦 Packages/Libraries
 
@@ -18,23 +11,38 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🏛 Architectural Patterns (feel free to add new wiki pages for specific patterns/examples)
 
--
+- [Project structure of Combox](https://www.youtube.com/watch?v=IA4yc0Z_f68)
+- [Background workers in Blitz](https://medium.com/@johncantrell97/background-workers-in-blitz-31fe5f3b6ce6)
 
 ### 🏗 Made With Blitz (include link to repo if open-source)
 
 - [Combox](https://combox.app)
+- [Quirrel - Job Queueing for Next.js/Blitz.js x Vercel](https://quirrel.dev/)
+- https://github.com/alan2207/blitzjs-realworld-app
+- https://github.com/arnavawasthi/internal_tools/
+- [techjobs.sg](https://techjobs.sg)
 
-### 📹 Meetup Talks
+### 🎤 Podcasts
 
-- 2020/9/17 - [nor(DEV):Live](https://www.youtube.com/watch?v=UsJl7Mn5Y0E) (Brandon Bayer)
-- 2020/9/10 - [Mintbean Masterclass on Blitz.js](https://www.youtube.com/watch?v=3pnJx8GrJ2U) (Brandon Bayer)
+- 2020/7/3 - [JS Party — Blitz.js puts React on Rails](https://changelog.com/jsparty/133) (Brandon Bayer)
+- 2020/6/9 - [JAMStack Radio — Building Fullstack React Apps with Brandon Bayer](https://www.heavybit.com/library/podcasts/jamstack-radio/ep-60-building-fullstack-react-apps-with-brandon-bayer)
 
 ### 🎥 Conference Talks
 
 - 2020/7/1 - [Prisma Day 2020](https://youtu.be/fIexr5UZfhU) (Brandon Bayer)
 - 2020/5/17 - [React Europe 2020](https://www.youtube.com/watch?v=ZSD5ifGTlag) (Brandon Bayer)
 
-### 🎤 Podcasts
+### 📹 Meetup Talks
 
-- 2020/7/3 - [JS Party — Blitz.js puts React on Rails](https://changelog.com/jsparty/133) (Brandon Bayer)
-- 2020/6/9 - [JAMStack Radio — Building Fullstack React Apps with Brandon Bayer](https://www.heavybit.com/library/podcasts/jamstack-radio/ep-60-building-fullstack-react-apps-with-brandon-bayer)
+- 2020/9/17 - [nor(DEV):Live](https://www.youtube.com/watch?v=UsJl7Mn5Y0E) (Brandon Bayer)
+- 2020/9/10 - [Mintbean Masterclass on Blitz.js](https://www.youtube.com/watch?v=3pnJx8GrJ2U) (Brandon Bayer)
+
+
+### 👩‍🏫 Tutorials/Courses
+
+-
+
+### ✏️ Misc Blog Posts
+
+- [Create a Dashboard App with vidajs and blitzjs](https://blog.vida.io/2020-create-a-dashboard-app-with-vidajs-and-blitzjs/)
+- [Building a web-monetized RSS reader using Blitz.js](https://dev.to/emma/building-a-web-monetized-rss-reader-using-blitz-js-5gb3)
