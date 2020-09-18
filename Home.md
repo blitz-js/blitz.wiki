@@ -16,8 +16,8 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🏗 Made With Blitz (include link to repo if open-source)
 
-- [Combox - All your Instagram comments, in one easy to manage feed.](https://combox.app)
-- [Homeschool Boss - Standardized testing for homeschool students](https://app.homeschoolboss.com/book-testing)
+- [Combox](https://combox.app) - All your Instagram comments, in one easy to manage feed.
+- [Homeschool Boss](https://app.homeschoolboss.com/book-testing) - Standardized testing for homeschool students
 - [Quirrel - Job Queueing for Next.js/Blitz.js x Vercel](https://quirrel.dev/)
 - https://github.com/alan2207/blitzjs-realworld-app
 - https://github.com/arnavawasthi/internal_tools/
