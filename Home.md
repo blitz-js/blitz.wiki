@@ -19,6 +19,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [Combox](https://combox.app) - All your Instagram comments, in one easy to manage feed.
 - [Homeschool Boss](https://app.homeschoolboss.com/book-testing) - Standardized testing for homeschool students
 - [Quirrel](https://quirrel.dev/) - Job Queueing for Next.js/Blitz.js x Vercel
+- [remote.uy](https://remote.uy/) - List of Uruguayan companies that promote remote or distributed work ([source code](https://github.com/cherta/remoteuy))
 - https://github.com/alan2207/blitzjs-realworld-app
 - https://github.com/arnavawasthi/internal_tools/
 - [techjobs.sg](https://techjobs.sg)
