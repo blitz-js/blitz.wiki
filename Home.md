@@ -42,8 +42,9 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🕹 Livestreams
 
-- [Kitze talks to Brandon from Blitz: New features in Blitz.js, Authentication, Recipes, etc.](https://youtu.be/-M3qTFk4RPo)
-- [Kitze talks to Brandon from Blitz: Learning Blitz.js ](https://youtu.be/VabqJgrJglM)
+- 2020/9/11 — [James Q Quick and Brandon](https://www.twitch.tv/videos/737958043)
+- 2020/8/5 — [Kitze talks to Brandon from Blitz: New features in Blitz.js, Authentication, Recipes, etc.](https://youtu.be/-M3qTFk4RPo)
+- 2020/5/20 — [Kitze talks to Brandon from Blitz: Learning Blitz.js ](https://youtu.be/VabqJgrJglM)
 
 ### 👩‍🏫 Tutorials/Courses
 
