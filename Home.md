@@ -24,6 +24,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - https://github.com/alan2207/blitzjs-realworld-app
 - https://github.com/arnavawasthi/internal_tools/
 - [techjobs.sg](https://techjobs.sg)
+- https://blitz-jobs.com/ - Blitz.js Job Board ([source code](https://github.com/sandulat/blitz-jobs))
 
 ### 🎤 Podcasts
 
