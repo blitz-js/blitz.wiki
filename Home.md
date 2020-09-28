@@ -53,6 +53,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### ✏️ Misc Blog Posts
 
+- [blitz-js prisma rails 倒し方](https://zenn.dev/mizchi/articles/cbe81299e145491676f8)
 - [Create a Dashboard App with vidajs and blitzjs](https://blog.vida.io/2020-create-a-dashboard-app-with-vidajs-and-blitzjs/)
 - [Building a web-monetized RSS reader using Blitz.js](https://dev.to/emma/building-a-web-monetized-rss-reader-using-blitz-js-5gb3)
 - [⚡️Blitz.js - React on Rails - Qiita](https://qiita.com/nitaking/items/edfaae19d0b54aae7f9c)
