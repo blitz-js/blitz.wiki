@@ -57,3 +57,6 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [Create a Dashboard App with vidajs and blitzjs](https://blog.vida.io/2020-create-a-dashboard-app-with-vidajs-and-blitzjs/)
 - [Building a web-monetized RSS reader using Blitz.js](https://dev.to/emma/building-a-web-monetized-rss-reader-using-blitz-js-5gb3)
 - [⚡️Blitz.js - React on Rails - Qiita](https://qiita.com/nitaking/items/edfaae19d0b54aae7f9c)
+
+### Other
+- [Walkthrough of Next.js codebase](https://drive.google.com/file/d/1Kt44jEJG7SBAImHEvy8W4WKzv-5AIub8/view)
