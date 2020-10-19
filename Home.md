@@ -20,6 +20,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [Fungarzione](https://fungarzione.com) — The Changelog Of The Future (Kitze's new app)
 - [Quirrel](https://quirrel.dev/) - Job Queueing for Next.js/Blitz.js x Vercel
 - [Homeschool Boss](https://app.homeschoolboss.com/book-testing) - Standardized testing for homeschool students
+- [scrobble.mo](https://scrobble.moe) — Plex anime scrobbler ([source code](https://github.com/sachaw/scrobble-moe))
 - [remote.uy](https://remote.uy/) - List of Uruguayan companies that promote remote or distributed work ([source code](https://github.com/cherta/remoteuy))
 - https://github.com/alan2207/blitzjs-realworld-app
 - https://github.com/arnavawasthi/internal_tools/
