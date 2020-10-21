@@ -60,4 +60,5 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [⚡️Blitz.js - React on Rails - Qiita](https://qiita.com/nitaking/items/edfaae19d0b54aae7f9c)
 
 ### Other
+- [Official Blitz.js Codesandbox Template](https://codesandbox.io/s/github/blitz-js/codesandbox-template)
 - [Walkthrough of Next.js codebase](https://drive.google.com/file/d/1Kt44jEJG7SBAImHEvy8W4WKzv-5AIub8/view)
