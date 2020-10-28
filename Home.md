@@ -25,7 +25,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [remote.uy](https://remote.uy/) - List of Uruguayan companies that promote remote or distributed work ([source code](https://github.com/cherta/remoteuy))
 - https://github.com/alan2207/blitzjs-realworld-app
 - https://github.com/arnavawasthi/internal_tools/
-- [techjobs.sg](https://techjobs.sg)
+- [techjobs.sg](https://techjobs.sg) - Job board for tech jobs in 🇸🇬 Singapore ([source code](https://github.com/abuuzayr/techjobs))
 
 ### 🎤 Podcasts
 
