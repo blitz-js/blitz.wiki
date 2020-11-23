@@ -40,6 +40,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 📹 Meetup Talks
 
+- 2020/11/18 - [Blitz.jsの紹介](https://speakerdeck.com/nitaking/blitz-dot-jsfalseshao-jie):フロントスペシャリスト達が語る最新Vue/React動向 iCARE Dev Meetup #15 (Satoshi Nitawaki)
 - 2020/10/22 - [Fully-typed fullstack development using Blitz.js - TypeScript Berlin](https://www.youtube.com/watch?v=uLh6z1R6U-I) (Simon Knott)
 - 2020/9/17 - [nor(DEV):Live](https://www.youtube.com/watch?v=UsJl7Mn5Y0E) (Brandon Bayer)
 - 2020/9/10 - [Mintbean Masterclass on Blitz.js](https://www.youtube.com/watch?v=3pnJx8GrJ2U) (Brandon Bayer)
