@@ -13,6 +13,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 - [Project structure of Combox](https://www.youtube.com/watch?v=IA4yc0Z_f68)
 - [Background workers in Blitz](https://medium.com/@johncantrell97/background-workers-in-blitz-31fe5f3b6ce6)
+- [How to Run Prisma Studio in Production on Render.com](https://github.com/blitz-js/blitz/wiki/How-to-Run-Prisma-Studio-in-Production-on-Render.com)
 
 ### 🏗 Made With Blitz (include link to repo if open-source)
 
