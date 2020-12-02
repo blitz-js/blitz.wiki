@@ -1,4 +1,4 @@
-Prisma Studio is a great GUI to directly access your database. By default it only runs locally, but we can run it also run it securely in production fairly easily.
+Prisma Studio is a great GUI to directly access your database. By default it only runs locally, but we can also run it securely in production fairly easily.
 
 We use [Caddy](https://caddyserver.com) as a reverse proxy in front of Prisma Studio to add HTTP Basic Auth to ensure that no one else can access your DB!
 
