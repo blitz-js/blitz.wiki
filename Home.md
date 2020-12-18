@@ -36,6 +36,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🎥 Conference Talks
 
+- 2020/10/27 - [Next.js Conf Lightning Talk](https://www.youtube.com/watch?v=ndmC_546D1s) (Brandon Bayer)
 - 2020/10/16 - [React Summit 2020](https://www.youtube.com/watch?v=x2uIhjuz4vk&feature=youtu.be) (Brandon Bayer)
 - 2020/7/1 - [Prisma Day 2020](https://youtu.be/fIexr5UZfhU) (Brandon Bayer)
 - 2020/5/17 - [React Europe 2020](https://www.youtube.com/watch?v=ZSD5ifGTlag) (Brandon Bayer)
