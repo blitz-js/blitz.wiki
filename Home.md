@@ -50,6 +50,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🕹 Livestreams
 
+- 2020/12/8 - [Workshop at Reactathon by Brandon](https://www.youtube.com/watch?v=jjYd67R-Mi4)
 - 2020/9/11 — [James Q Quick and Brandon](https://www.youtube.com/watch?v=oyEFCBfgsFE)
 - 2020/8/5 — [Kitze talks to Brandon from Blitz: New features in Blitz.js, Authentication, Recipes, etc.](https://youtu.be/-M3qTFk4RPo)
 - 2020/5/20 — [Kitze talks to Brandon from Blitz: Learning Blitz.js ](https://youtu.be/VabqJgrJglM)
