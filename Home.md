@@ -31,6 +31,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🎤 Podcasts
 
+- 2020/12/15 - [FSJam - Blitz.js and Fullstack React with Brandon Bayer](https://fsjam.org/episodes/episode-6-blitz-js-and-fullstack-react-with-brandon-bayer) (Brandon Bayer)
 - 2020/7/3 - [JS Party — Blitz.js puts React on Rails](https://changelog.com/jsparty/133) (Brandon Bayer)
 - 2020/6/9 - [JAMStack Radio — Building Fullstack React Apps with Brandon Bayer](https://www.heavybit.com/library/podcasts/jamstack-radio/ep-60-building-fullstack-react-apps-with-brandon-bayer)
 
@@ -43,6 +44,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 📹 Meetup Talks
 
+- 2020/11/25 - [React JS Vancouver Blitz.js Overview](https://youtu.be/5ytmx4IS4jY?t=1755) (Brandon Bayer)
 - 2020/11/18 - [Blitz.jsの紹介](https://speakerdeck.com/nitaking/blitz-dot-jsfalseshao-jie):フロントスペシャリスト達が語る最新Vue/React動向 iCARE Dev Meetup #15 (Satoshi Nitawaki)
 - 2020/10/22 - [Fully-typed fullstack development using Blitz.js - TypeScript Berlin](https://www.youtube.com/watch?v=uLh6z1R6U-I) (Simon Knott)
 - 2020/9/17 - [nor(DEV):Live](https://www.youtube.com/watch?v=UsJl7Mn5Y0E) (Brandon Bayer)
