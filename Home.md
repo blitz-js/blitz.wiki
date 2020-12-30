@@ -31,6 +31,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🎤 Podcasts
 
+- 2020/12/30 - [Modern Web Podcast - Full Stack JavaScript is here! Blitz.js](https://modernweb.podbean.com/e/s07e18-modern-web-podcast-full-stack-javascript-is-here-blitzjs-with-brandon-bayer-creator-of-blitz/) (Brandon Bayer)
 - 2020/12/15 - [FSJam - Blitz.js and Fullstack React with Brandon Bayer](https://fsjam.org/episodes/episode-6-blitz-js-and-fullstack-react-with-brandon-bayer) (Brandon Bayer)
 - 2020/7/3 - [JS Party — Blitz.js puts React on Rails](https://changelog.com/jsparty/133) (Brandon Bayer)
 - 2020/6/9 - [JAMStack Radio — Building Fullstack React Apps with Brandon Bayer](https://www.heavybit.com/library/podcasts/jamstack-radio/ep-60-building-fullstack-react-apps-with-brandon-bayer)
