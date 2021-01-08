@@ -17,6 +17,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🏗 Made With Blitz (include link to repo if open-source)
 
+- [Budg](https://budg.co/) - The tool you need to track your subscriptions
 - [Combox](https://combox.app) - All your Instagram comments, in one easy to manage feed.
 - [Dweet](https://www.dweet.com/) - A quality recruiting service for the luxury & fashion industry.
 - [Fungarzione](https://fungarzione.com) — The Changelog Of The Future (Kitze's new app)
