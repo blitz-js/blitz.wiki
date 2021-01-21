@@ -5,6 +5,10 @@
 This is a public place to post links, resources, tutorials, open-source Blitz apps, apps made with Blitz, etc. Please add whatever you want that's related to Blitz! You can create new categories if needed.
 
 
+### 🌍 International Communities
+
+- [Unofficial Japanese Slack](https://blitzjs-jp.slack.com/join/shared_invite/zt-l7ua55j5-BekUVrIDbBHA6Y0VkOfjyw#/)
+
 ### 📦 Packages/Libraries
 
 -
