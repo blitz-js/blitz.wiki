@@ -1,5 +1,7 @@
 Impersonating other users is often a critical tool for SaaS applications. Here's how you do it with Blitz.
 
+![Screenshot of what it looks like](https://pbs.twimg.com/media/EsWuHShXcAEgEtw?format=jpg&name=large)
+
 Add `impersonatingFromUserId` type to session.
 ```tsx
 // types.ts
