@@ -22,6 +22,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🏗 Made With Blitz (include link to repo if open-source)
 
+- [Mensaje](https://mensaje.ingenious-agency.vercel.app/) - A small app to do company-wide announcements over Slack ([source code](https://github.com/ingenious-agency/mensaje))
 - [Mr. Gamble](https://mr-gamble.com/) - One of the larger sites for finding online casinos
 - [Budg](https://budg.co/) - The tool you need to track your subscriptions
 - [Combox](https://combox.app) - All your Instagram comments, in one easy to manage feed.
@@ -34,7 +35,6 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [remote.uy](https://remote.uy/) - List of Uruguayan companies that promote remote or distributed work ([source code](https://github.com/cherta/remoteuy))
 - https://github.com/alan2207/blitzjs-realworld-app
 - https://github.com/arnavawasthi/internal_tools/
-- [techjobs.sg](https://techjobs.sg) - Job board for tech jobs in 🇸🇬 Singapore ([source code](https://github.com/abuuzayr/techjobs))
 
 ### 🎤 Podcasts
 
