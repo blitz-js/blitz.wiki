@@ -68,7 +68,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 👩‍🏫 Tutorials/Courses
 
--
+- [Egghead - Getting Started with Blitz.js](https://egghead.io/playlists/getting-started-with-blitz-js-0585)
 
 ### ✏️ Misc Blog Posts
 
