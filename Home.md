@@ -11,7 +11,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 📦 Packages/Libraries
 
--
+- [blitz-guard](https://github.com/ntgussoni/blitz-guard) - Centralized, permission-based authorization
 
 ### 🏛 Architectural Patterns (feel free to add new wiki pages for specific patterns/examples)
 
