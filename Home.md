@@ -47,6 +47,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🎥 Conference Talks
 
+- 2021/1/31 - [Complete Intro to Blitz.js (Beta Preview, Jan 31, 2021)](https://www.youtube.com/watch?v=UHyx8MtCVVk) (Brandon Bayer)
 - 2020/10/27 - [Next.js Conf Lightning Talk](https://www.youtube.com/watch?v=ndmC_546D1s) (Brandon Bayer)
 - 2020/10/16 - [React Summit 2020](https://www.youtube.com/watch?v=x2uIhjuz4vk&feature=youtu.be) (Brandon Bayer)
 - 2020/7/1 - [Prisma Day 2020](https://youtu.be/fIexr5UZfhU) (Brandon Bayer)
