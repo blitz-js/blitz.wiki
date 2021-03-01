@@ -35,13 +35,13 @@ export const ImpersonateUserInput = z.object({
 export type ImpersonateUserInputType = z.infer<typeof ImpersonateUserInput>
 
 export default async function impersonateUser(input: ImpersonateUserInputType, ctx: Ctx) {
-  ctx.session.authorize("admin")
+  ctx.session.$authorize("admin")
   const { userId } = ImpersonateUserInput.parse(input)
 
   const user = await db.user.findFirst({ where: { id: userId } })
   assert(user, "Could not find user id " + userId)
 
-  await ctx.session.create({
+  await ctx.session.$create({
     userId: user.id,
     role: "admin",
     orgId: user.organizationId,
@@ -60,7 +60,7 @@ import assert from "utils/assert"
 import { logger } from "utils/logger"
 
 export default async function impersonateUser(_: any, ctx: Ctx) {
-  ctx.session.authorize("admin")
+  ctx.session.$authorize("admin")
 
   const userId = ctx.session.publicData.impersonatingFromUserId
   if (!userId) {
@@ -73,7 +73,7 @@ export default async function impersonateUser(_: any, ctx: Ctx) {
   })
   assert(user, "Could not find user id " + userId)
 
-  await ctx.session.create({
+  await ctx.session.$create({
     userId: user.id,
     role: user.admin ? "admin" : "customer",
     orgId: user.organizationId,
@@ -86,43 +86,54 @@ export default async function impersonateUser(_: any, ctx: Ctx) {
 
 Add form similar to this to switch users.
 ```tsx
-<Form
-  schema={ImpersonateUserInput}
-  onSubmit={async (values) => {
-    try {
-      await impersonateUserMutation(values)
-      queryCache.clear()
-    } catch (error) {
-      return {
-        [FORM_ERROR]:
-          "Sorry, we had an unexpected error. Please try again. - " + error.toString(),
-      }
-    }
-  }}
->
-  <div className="shadow overflow-hidden sm:rounded-md">
-    <div className="px-4 py-5 bg-white sm:p-6">
-      <LabeledTextField
-        name="userId"
-        type="number"
-        label="User ID"
-        outerProps={{ className: "col-span-6 sm:col-span-3" }}
-      />
-    </div>
-    <div className="px-4 py-3 bg-gray-50 flex justify-end items-center sm:px-6 space-x-3">
-      <Button disabled={isLoading}>Switch to User</Button>
-    </div>
-  </div>
-</Form>
+import { useMutation } from "blitz"
+import { queryCache } from "react-query"
+import impersonateUser, { impersonateUserInput } from "app/auth/mutations/impersonateUser"
+import Form from "app/core/components/Form"
+import LabeledTextField from "app/core/components/LabeledTextField"
+
+export const ImpersonateUserForm = () => {
+  const [impersonateUserMutation] = useMutation(impersonateUser)
+
+  return (
+    <Form
+      schema={ImpersonateUserInput}
+      onSubmit={async (values) => {
+        try {
+          await impersonateUserMutation(values)
+          queryCache.clear()
+        } catch (error) {
+          return {
+            [FORM_ERROR]:
+              "Sorry, we had an unexpected error. Please try again. - " + error.toString(),
+          }
+        }
+      }}
+    >
+      <div className="shadow overflow-hidden sm:rounded-md">
+        <div className="px-4 py-5 bg-white sm:p-6">
+          <LabeledTextField
+            name="userId"
+            type="number"
+            label="User ID"
+            outerProps={{ className: "col-span-6 sm:col-span-3" }}
+          />
+        </div>
+        <div className="px-4 py-3 bg-gray-50 flex justify-end items-center sm:px-6 space-x-3">
+          <button disabled={isLoading}>Switch to User</button>
+        </div>
+      </div>
+    </Form>
+  )
+}
 ```
 
 Add this component at the top of your Layout(s).
 ```tsx
 // app/core/components/ImpersonatingUserNotice.tsx
 import { invoke, useSession } from "blitz"
-import { Button } from "app/core/components/Button"
-import stopImpersonating from "app/auth/mutations/stopImpersonating"
 import { queryCache } from "react-query"
+import stopImpersonating from "app/auth/mutations/stopImpersonating"
 
 export const ImpersonatingUserNotice = () => {
   const session = useSession()
@@ -131,16 +142,15 @@ export const ImpersonatingUserNotice = () => {
   return (
     <div className="bg-yellow-400 px-2 py-1 text-center font-semibold">
       Currently impersonating user {session.userId}{" "}
-      <Button
-        color="transparent"
-        textColor="black"
+      <button
+        className="appearance-none bg-transparent text-black uppercase"
         onClick={async () => {
           await invoke(stopImpersonating, {})
           queryCache.clear()
         }}
       >
-        EXIT
-      </Button>
+        Exit
+      </button>
     </div>
   )
 }
