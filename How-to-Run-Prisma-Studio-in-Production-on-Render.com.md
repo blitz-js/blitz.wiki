@@ -12,7 +12,7 @@ We use [Caddy](https://caddyserver.com) as a reverse proxy in front of Prisma St
 
 # Note: the urls use `http`, not `https` because Render adds `https` at a higher layer
 http://${RENDER_EXTERNAL_HOSTNAME},
-http://yourproductiondomain.com {
+http://admin.yourproductiondomain.com {
   reverse_proxy 0.0.0.0:5555
   log
   basicauth {
