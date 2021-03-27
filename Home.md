@@ -35,6 +35,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [remote.uy](https://remote.uy/) - List of Uruguayan companies that promote remote or distributed work ([source code](https://github.com/cherta/remoteuy))
 - https://github.com/alan2207/blitzjs-realworld-app
 - https://github.com/arnavawasthi/internal_tools/
+- [Long term visas](https://longtermvisas.com/) - A platform for people to discover countries they can relocate/immigrate to.
 
 ### 🎤 Podcasts
 
