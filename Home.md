@@ -36,6 +36,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - https://github.com/alan2207/blitzjs-realworld-app
 - https://github.com/arnavawasthi/internal_tools/
 - [Long term visas](https://longtermvisas.com/) - A platform for people to discover countries they can relocate/immigrate to.
+- [Word Anthakshari](https://play.goldwidow.io/) - A multiplayer game testing your knowledge of words in a category, like world countries. Users are able to create their own lists.
 
 ### 🎤 Podcasts
 
