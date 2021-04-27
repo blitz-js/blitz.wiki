@@ -31,13 +31,10 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [Quirrel](https://quirrel.dev/) - Job Queueing for Next.js/Blitz.js x Vercel ([source code](https://github.com/quirrel-dev/quirrel.dev))
 - [Eminate](https://www.eminate.io/) - Slack app that automates communication and visualizes information flows within a company.
 - [Homeschool Boss](https://app.homeschoolboss.com/book-testing) - Standardized testing for homeschool students
-- https://blitz-jobs.com/ - Blitz.js Job Board ([source code](https://github.com/sandulat/blitz-jobs))
 - [scrobble.mo](https://scrobble.moe) — Plex anime scrobbler ([source code](https://github.com/sachaw/scrobble-moe))
-- [remote.uy](https://remote.uy/) - List of Uruguayan companies that promote remote or distributed work ([source code](https://github.com/cherta/remoteuy))
-- https://github.com/alan2207/blitzjs-realworld-app
-- https://github.com/arnavawasthi/internal_tools/
 - [Long term visas](https://longtermvisas.com/) - A platform for people to discover countries they can relocate/immigrate to.
 - [Word Anthakshari](https://play.goldwidow.io/) - A multiplayer game testing your knowledge of words in a category, like world countries. Users are able to create their own lists.
+- [Hyperlocal](https://hyperlocal.builtforfifty.com) - A listing of apps, services, products and communities made by Singaporeans
 
 ### 🎤 Podcasts
 
