@@ -29,6 +29,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [Dweet](https://www.dweet.com/) - A quality recruiting service for the luxury & fashion industry.
 - [Fungarzione](https://fungarzione.com) — The Changelog Of The Future (Kitze's new app)
 - [Quirrel](https://quirrel.dev/) - Job Queueing for Next.js/Blitz.js x Vercel ([source code](https://github.com/quirrel-dev/quirrel.dev))
+- [Eminate - Slack app that automates communication and visualizes information flows within a company.](https://www.eminate.io/)
 - [Homeschool Boss](https://app.homeschoolboss.com/book-testing) - Standardized testing for homeschool students
 - https://blitz-jobs.com/ - Blitz.js Job Board ([source code](https://github.com/sandulat/blitz-jobs))
 - [scrobble.mo](https://scrobble.moe) — Plex anime scrobbler ([source code](https://github.com/sachaw/scrobble-moe))
