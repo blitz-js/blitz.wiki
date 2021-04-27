@@ -38,6 +38,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🎤 Podcasts
 
+- 2021/4/7 - [FSJam - To Fork or Not to Fork](https://twitter.com/FSJamorg/status/1387151653766242307) (Brandon Bayer)
 - 2021/1/28 - [FSJam - SuperJson, Cron/Background Processing, and Quirrel](https://fsjam.org/episodes/episode-15-quirrel-with-simon-knott) (Simon Knott)
 - 2021/1/12 - [PodRocket - Blitz.js (by LogRocket)](https://podcasts.apple.com/us/podcast/blitz-js-with-brandon-bayer/id1539945251?i=1000505172136) - (Brandon Bayer)
 - 2020/12/30 - [Modern Web Podcast - Full Stack JavaScript is here! Blitz.js](https://modernweb.podbean.com/e/s07e18-modern-web-podcast-full-stack-javascript-is-here-blitzjs-with-brandon-bayer-creator-of-blitz/) (Brandon Bayer)
