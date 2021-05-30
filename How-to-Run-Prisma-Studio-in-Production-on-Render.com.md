@@ -20,7 +20,7 @@ http://admin.yourproductiondomain.com {
   }
 }
 ```
-3. Add the following to your `render.yml` file: 
+3. Add the following to your `render.yaml` file: 
 ```yaml
 services:
   - type: web
