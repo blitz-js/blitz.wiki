@@ -29,6 +29,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 - [Combox](https://combox.app) - All your Instagram comments, in one easy to manage feed.
 - [Dweet](https://www.dweet.com/) - A quality recruiting service for the luxury & fashion industry.
 - [Fungarzione](https://fungarzione.com) — The Changelog Of The Future (Kitze's new app)
+- [Lure Masters](https://www.luremasters.net/) - We offer you to challenge yourself to compete in exciting online fishing tournaments and win great prizes!
 - [Quirrel](https://quirrel.dev/) - Job Queueing for Next.js/Blitz.js x Vercel ([source code](https://github.com/quirrel-dev/quirrel.dev))
 - [Eminate](https://www.eminate.io/) - Slack app that automates communication and visualizes information flows within a company.
 - [Homeschool Boss](https://app.homeschoolboss.com/book-testing) - Standardized testing for homeschool students
