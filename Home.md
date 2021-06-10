@@ -22,6 +22,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🏗 Made With Blitz (include link to repo if open-source)
 
+- [GitNation Portal](https://portal.gitnation.org/) - Explore all GitNation conference talks and workshops
 - [Tansy](https://www.tansy.co/) - See exactly how your new monthly mortgage or car payment fits into your future cash flow.
 - [Mensaje](https://mensaje.ingenious-agency.vercel.app/) - A small app to do company-wide announcements over Slack ([source code](https://github.com/ingenious-agency/mensaje))
 - [Mr. Gamble](https://mr-gamble.com/) - One of the larger sites for finding online casinos
