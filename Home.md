@@ -67,7 +67,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🕹 Livestreams
 
-- 2021/7/9 - [Let's Learn Blitz.js! (with Brandon Bayer) — Learn With Jason](https://youtu.be/GAcjC2Aold0) (Brandon Bayer)
+- 2021/7/9 - [Let's Learn Blitz.js! (with Brandon Bayer) — Learn With Jason](https://youtu.be/GAcjC2Aold0)
 - 2020/12/8 - [Workshop at Reactathon by Brandon](https://www.youtube.com/watch?v=jjYd67R-Mi4)
 - 2020/9/11 — [James Q Quick and Brandon](https://www.youtube.com/watch?v=oyEFCBfgsFE)
 - 2020/8/5 — [Kitze talks to Brandon from Blitz: New features in Blitz.js, Authentication, Recipes, etc.](https://youtu.be/-M3qTFk4RPo)
@@ -75,6 +75,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 👩‍🏫 Tutorials/Courses
 
+- 2021/7/16 - [Workshop: Build Fullstack Apps in Record Time with Blitz.js - Simon Knott](https://www.youtube.com/watch?v=ON8V-OYHrEs)
 - [Egghead - Getting Started with Blitz.js](https://egghead.io/playlists/getting-started-with-blitz-js-0585)
 
 ### ✏️ Misc Blog Posts
