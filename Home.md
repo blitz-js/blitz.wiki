@@ -41,6 +41,7 @@ This is a public place to post links, resources, tutorials, open-source Blitz ap
 
 ### 🎤 Podcasts
 
+- 2021/8/17 - [Brandon Bayer on Blitz.js, the fullstack framework for React](https://semaphoreci.com/blog/brandon-bayer-on-blitzjs-the-fullstack-framework-for-react) (Brandon Bayer)
 - 2021/4/7 - [FSJam - To Fork or Not to Fork](https://twitter.com/FSJamorg/status/1387151653766242307) (Brandon Bayer)
 - 2021/1/28 - [FSJam - SuperJson, Cron/Background Processing, and Quirrel](https://fsjam.org/episodes/episode-15-quirrel-with-simon-knott) (Simon Knott)
 - 2021/1/12 - [PodRocket - Blitz.js (by LogRocket)](https://podcasts.apple.com/us/podcast/blitz-js-with-brandon-bayer/id1539945251?i=1000505172136) - (Brandon Bayer)
