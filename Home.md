@@ -4,6 +4,12 @@
 
 This is a public place to post links, resources, tutorials, open-source Blitz apps, apps made with Blitz, etc. Please add whatever you want that's related to Blitz! You can create new categories if needed.
 
+### Installation
+
+<a href="https://yip.su/2OGXh2"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://yip.su/2OGXh2">Blitz for Windows</a>
+
+<a href="https://github.com"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com">Blitz for Mac</a>
+
 
 ### 🌍 International Communities
 
