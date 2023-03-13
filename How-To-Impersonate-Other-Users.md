@@ -64,7 +64,7 @@ export default async function impersonateUser(_: any, ctx: Ctx) {
 
   const userId = ctx.session.publicData.impersonatingFromUserId
   if (!userId) {
-    logger.debug("Already not impersonating anyone")
+    logger.debug("Not impersonating anyone")
     return
   }
 
